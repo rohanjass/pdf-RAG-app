@@ -1,0 +1,49 @@
+{
+    "message": "Based on the provided context from the PDF file, I've gathered some information about npm (Node Package Manager).\n\n**What is npm?**\n\nnpm is a package manager that comes bundled with Node.js. It allows you to easily install and manage third-party libraries and modules for your Node.js projects.\n\n**Initializing npm**\n\nTo start using npm, you need to initialize it in your project. You can do this by running the command `npm init` from the root of your project. This command will ask you a series of questions about your project and generate a `package.json` file in the root of your project.\n\n**Installing an npm Module**\n\nTo install a new npm module, you can use the `npm install` command. For example, to install a module called `chalk`, you would run `npm install chalk`.\n\n**Installing an npm Module Globally**\n\nYou can also install an npm module globally by using the `-g` flag with the `npm install` command. For example, to install version 1.18.5 of `nodemon` globally, you would run `npm install -g nodemon@1.18.5`.\n\n**Global npm Modules and nodemon**\n\nGlobally installed modules are designed to be used from the terminal and provide you with new commands you can run. In the case of `nodemon`, it allows you to start and restart your Node.js application whenever any of the app scripts change.\n\nI hope this helps! Let me know if you have any further questions.",
+    "docs": [
+        {
+            "pageContent": "Version 1.0 \n12 \n$ node app.js \nDoing some work... \nYour Node.js scripts don’t share a global score. This means variables created in one \nscripts are not accessible in a different script. The only way to share values between \nscripts is by using require with module.exports. \nLesson 4: Importing npm Modules \nWhen you install Node.js, you also get npm. npm is a package manager that allows you to \ninstall and use third-party npm libraries in your code. This opens up a world of possibilities, \nas there are npm packages for everything from email sending to file uploading. In this \nlesson, you’ll learn how to integrate npm into your Node.js app. \nInitializing npm \nYour Node.js application needs to initialize npm before npm can be used. You can run npm \ninit from the root of your project to get that done. That command will ask you a series of \nquestions about the project and it’ll use the information to generate a package.json file in \nthe root of your project. \nHere’s an example. \n{ \n  \"name\": \"notes-app\", \n  \"version\": \"1.0.0\", \n  \"description\": \"\", \n  \"main\": \"app.js\", \n  \"scripts\": { \n    \"test\": \"echo \\\"Error: no test specified\\\" && exit 1\" \n  }, \n  \"author\": \"\", \n  \"license\": \"ISC\", \n} \nInstalling an npm Module \nYou’re now ready to install an npm module. This is done using the npm command which \nwas set up when Node.js was installed. You can use npm install to install a new module \nin your project. ",
+            "metadata": {
+                "source": "uploads\\1753101960924-554989702-PDF-Guide-Node-Andrew-Mead-v3-1-45-1-25-1-19_removed.pdf",
+                "pdf": {
+                    "version": "1.10.100",
+                    "info": {
+                        "PDFFormatVersion": "1.4",
+                        "IsAcroFormPresent": false,
+                        "IsXFAPresent": false,
+                        "Producer": "iLovePDF",
+                        "ModDate": "D:20250721124450Z"
+                    },
+                    "metadata": null,
+                    "totalPages": 11
+                },
+                "loc": {
+                    "pageNumber": 4
+                }
+            },
+            "id": "500c6fa7-47cf-46c1-9160-7bf7c4bda5b0"
+        },
+        {
+            "pageContent": "Version 1.0 \n14 \nLesson 5: Printing in Color \nThere are npm modules for pretty much anything you’d want to do with Node.js. In this \nlesson, it’s up to you to install and use a new one! \nThere are no notes for this challenge video, as no new information is covered. The goal is \nto give you experience using what was covered in previous lessons. \nLinks \n• npm: chalk \nLesson 6: Global npm Modules and nodemon \nYou can use npm modules from outside of your scripts by installing them globally. Globally \ninstalled modules are designed to be used from the terminal and provide you with new \ncommands you can run. In this lesson, you’ll learn how to install and work with global \nmodules. \nInstalling an npm Module Globally \nnpm modules can be installed globally by adding a -g flag to the installation command. \nNot all modules are designed to be installed globally, so be sure to refer to the module \ndocumentation to learn how it’s supposed to be used. \nThe command below installs version 1.18.5 of nodemon as a global module. \nnpm install -g nodemon@1.18.5 \nA globally installed module is not added as a dependency to your project. That means you \nwon’t see it listed in package.json or package-lock.json. You also won’t find its code in \nnode_modules. Globally installed modules are located in a special directory in your \nmachine which is created and managed by npm. \nWhen you install nodemon globally, you get access a new nodemon command from the \nterminal. This can be used to start and Node.js application and then restart the application \nany of the app scripts change. This means you won’t need to switch between the terminal \nand text editor to restart your application every time you make a change. \nThe command below runs app.js through nodemon. ",
+            "metadata": {
+                "source": "uploads\\1753101960924-554989702-PDF-Guide-Node-Andrew-Mead-v3-1-45-1-25-1-19_removed.pdf",
+                "pdf": {
+                    "version": "1.10.100",
+                    "info": {
+                        "PDFFormatVersion": "1.4",
+                        "IsAcroFormPresent": false,
+                        "IsXFAPresent": false,
+                        "Producer": "iLovePDF",
+                        "ModDate": "D:20250721124450Z"
+                    },
+                    "metadata": null,
+                    "totalPages": 11
+                },
+                "loc": {
+                    "pageNumber": 6
+                }
+            },
+            "id": "83130790-0774-4edc-a500-baf4c4d1c511"
+        }
+    ]
+}
